@@ -21,4 +21,6 @@
   /*尺寸和边界*/
   --size-border: max(1px, 0.1rem);
   --size-max-screen-height: calc(100dvh - 1.6rem);
+  --size-padding-hero: calc(6.6rem + var(--size-border));
+  --border-base: var(--size-border) solid var(--content-border);
 }

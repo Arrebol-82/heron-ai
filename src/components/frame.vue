@@ -2,7 +2,7 @@
 .viewport-frame {
   position: fixed;
   inset: 0.8rem;
-  border: var(--content-border) 1px solid;
+  border: var(--border-base);
   pointer-events: none;
   z-index: 100;
 }

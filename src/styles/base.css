@@ -7,8 +7,14 @@
 }
 
 html {
+  /*隐藏滚动条*/
+  scrollbar-width: none;
   font-size: 62.5%; /* 让 1rem = 10px，方便后面直接按 10 进制换算像素 */
   overscroll-behavior: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
 }
 
 html::selection {
@@ -17,6 +23,8 @@ html::selection {
 }
 
 body {
+  /*隐藏滚动条*/
+  scrollbar-width: none;
   min-height: 100dvh;
   padding: 8px;
   background-color: #f5f5ee; /* 1. 纯色兜底（图片解码前防闪白） */
@@ -45,6 +53,9 @@ img {
 }
 
 button {
+  padding: 0;
+  text-align: left;
+  line-height: inherit;
   font-family: inherit;
   background: none;
   border: none;
