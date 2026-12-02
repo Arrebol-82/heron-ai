@@ -61,7 +61,6 @@ import Arrows from "@/icon/Arrows.vue";
 
 .intro-body-btn {
   display: flex;
-  align-items: center;
   width: fit-content;
 }
 
@@ -101,6 +100,15 @@ import Arrows from "@/icon/Arrows.vue";
   margin-bottom: 1.6rem;
   color: var(--content-tertiary);
 }
+
+.deco-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  transform: translateX(1px);
+  mix-blend-mode: multiply;
+}
 </style>
 <template>
   <div class="cta">
@@ -126,7 +134,7 @@ import Arrows from "@/icon/Arrows.vue";
           projects.</span
         >
         <a href="#" class="intro-body-btn">
-          <span class="txt txt-font-mono txt-14 lable">Learn more</span>
+          <span class="txt txt-font-mono txt-14 lable">CONTACT US</span>
           <div class="btn-fill-icon-inner">
             <Arrows class="btn-fill-icon-svg arrows" />
           </div>
@@ -135,9 +143,11 @@ import Arrows from "@/icon/Arrows.vue";
       <div></div>
     </div>
     <div class="cta-deco">
-      <div class="left-grid">1</div>
-      <div class="left-grid">2</div>
-      <div>3</div>
+      <div class="left-grid"></div>
+      <div class="left-grid">
+        <img src="../assets/image/Cta-sketch.webp" alt="" class="deco-img" />
+      </div>
+      <div></div>
     </div>
   </div>
 </template>

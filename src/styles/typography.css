@@ -20,6 +20,10 @@
   font-weight: 400;
 }
 
+.txt-teg {
+  font-weight: 500;
+}
+
 .txt-font-mono {
   letter-spacing: 0;
   text-transform: uppercase;
@@ -45,6 +49,14 @@
   height: 2rem;
 }
 
+.br {
+  border-right: var(--border-base);
+}
+
+.pd-1 {
+  padding: 1.6rem;
+}
+
 .h2 {
   font-size: 4.8rem;
   font-weight: 600;
@@ -55,4 +67,10 @@
 .h6 {
   font-size: 2.4rem;
   line-height: 1.1;
+}
+
+.h4 {
+  font-size: 3.2rem;
+  font-weight: 600;
+  line-height: 1;
 }
